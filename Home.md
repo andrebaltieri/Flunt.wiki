@@ -9,13 +9,15 @@ There are a few things you can do with **Flunt**, let's check them. Remember you
 ### Notifications
 Do you want to keep track of everything that happened on your classes? Simple! Just inherit from **Notifiable** class and you'll be able to **AddNotifications** and check if your class **Isvalid**.
 
+Please check the [Validations Wiki](https://github.com/andrebaltieri/flunt/wiki/Validations) for more details and examples.
+
 ### Design by Contracts
 Every time you add a condition (IF) to your code, you increase it's complexity, and if we take a look, there are a few conditions we could avoid, conditions that check if string is empty for example. So why don't we move it to a function, test it and re-use it? That is what we did!
 
 You can use the **Contract** class to specifify that some property is required, has a max len, or even to compare values.
 If any specification of your contract fails, it will automatically add a notification to your class.
 
-Please check the [Validations Wiki](https://github.com/andrebaltieri/flunt/wiki/Validations) for more details and examples.
+Please check the [Design By Contract Wiki](https://github.com/andrebaltieri/flunt/wiki/Design-By-Contract) for more details and examples.
 
 ### Specifications
 Don't want to mess your code with stupid but necessary validations? Just create specifications. With this, you can specify which validations are necessary to create a new customer for example, to edit an order, and goes on.
