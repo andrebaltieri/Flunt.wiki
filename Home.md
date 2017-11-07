@@ -15,9 +15,16 @@ Every time you add a condition (IF) to your code, you increase it's complexity, 
 You can use the **Contract** class to specifify that some property is required, has a max len, or even to compare values.
 If any specification of your contract fails, it will automatically add a notification to your class.
 
-Please check the [Validations Wiki](https://github.com/andrebaltieri/flunt/wiki/Validations) to see which validations you can apply.
+Please check the [Validations Wiki](https://github.com/andrebaltieri/flunt/wiki/Validations) for more details and examples.
 
 ### Specifications
 Don't want to mess your code with stupid but necessary validations? Just create specifications. With this, you can specify which validations are necessary to create a new customer for example, to edit an order, and goes on.
 
 Please, check [Specifications Wiki](https://github.com/andrebaltieri/flunt/wiki/Specifications) for more details and examples.
+
+### Fail Fast Validations
+Don't want to let anything bad arrive in your Domain? Fail Fast Validations is a way to validate the inputs as soons as your data arrives, failing immediately.
+
+You can use the **IValidatable** contract to ensure your class will be validated.
+
+Please check [Fail Fast Validation WIki](https://github.com/andrebaltieri/flunt/wiki/Fail-Fast-Validations) for more details and examples.
